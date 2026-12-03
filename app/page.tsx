@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Asterisk, ArrowUpRight, Copy, GitBranch, Mail, MapPin, Menu, X } from 'lucide-react'
+import { Asterisk, ArrowUpRight, Copy, Download, GitBranch, Mail, MapPin, Menu, X } from 'lucide-react'
 
 const projects = [
   { number: '01', title: 'Nour Baqin', type: 'PWA / PRODUCT', description: 'A calm, focused Islamic companion for reading, listening, and returning to daily rituals.', stack: 'Next.js · TypeScript · PWA', tone: 'project-sand', label: 'Read / Reflect', url: 'https://nour-baqin-updata.vercel.app/' },
@@ -42,7 +42,7 @@ export default function Page() {
       <section className="hero" id="top">
         <div className="hero-kicker"><span>Frontend Developer</span><span>Mansoura, EGYPT</span></div>
         <div className="hero-title"><span className="title-outline">BUILDING</span><span>DIGITAL</span><span className="title-offset">EXPERIENCES<Asterisk className="asterisk" aria-hidden="true" /></span></div>
-        <div className="hero-bottom"><p className="hero-intro">I&apos;m Mohamed — a junior frontend developer balancing <em>visual craft</em> with thoughtful code, so every interface feels clear, useful, and fast.</p><div className="scroll-note"><span className="arrow-down">↓</span> SCROLL TO EXPLORE</div></div>
+        <div className="hero-bottom"><p className="hero-intro">I&apos;m Mohamed — a junior frontend developer balancing <em>visual craft</em> with thoughtful code, so every interface feels clear, useful, and fast.</p><a className="cv-button" href="/1-Mohamed_Youssef_CV.pdf" download="Mohamed_Youssef_CV.pdf"><Download size={16} aria-hidden="true" /> Download CV <small>PDF</small></a><div className="scroll-note"><span className="arrow-down">↓</span> SCROLL TO EXPLORE</div></div>
         <div className="hero-orbit" aria-hidden="true"><span>REACT • NEXT • HTML5 • CSS3 • REACT • NEXT • HTML5 • CSS3 • </span></div>
       </section>
 
@@ -55,7 +55,7 @@ export default function Page() {
 
       <section className="about-section section-pad" id="about"><div className="about-marker"><Asterisk aria-hidden="true" /><p>( 02 — THE SHORT VERSION )</p></div><div className="about-copy"><h2>Good interfaces feel<br />like <em>good thinking.</em></h2><p>I&apos;m a motivated IT graduate who enjoys the space between a messy problem and its simplest digital solution. I care about the small things: a component that makes sense, a transition that feels right, a page that works everywhere without making the user wait.</p><p>When I&apos;m not building, I&apos;m learning, sketching ideas, and looking for better ways to make the web a little more human.</p><div className="about-facts"><div><b>2026</b><span>Graduating in<br />Information Technology</span></div><div><b>∞</b><span>Always curious<br />about what&apos;s next</span></div></div></div></section>
 
-      <section className="contact-section section-pad" id="contact"><div className="contact-top"><p className="eyebrow">( 03 — START A CONVERSATION )</p><span className="contact-index">LET&apos;S MAKE<br /><em>SOMETHING.</em></span></div><a className="email-link" href="mailto:my6017371@gmail.com">my6017371@gmail.com <ArrowUpRight size={28} /></a><div className="contact-bottom"><button className="copy-button" onClick={copyEmail}><Copy size={15} /> {copied ? 'Copied!' : 'Copy email'}</button><div className="socials"><a href="https://github.com/mohamed-youssef74" target="_blank" rel="noreferrer"><GitBranch size={18} /> GitHub</a><a href="https://wa.me/201004431773" target="_blank" rel="noreferrer"><Mail size={18} /> WhatsApp</a></div></div></section>
+      <section className="contact-section section-pad" id="contact"><div className="contact-top"><p className="eyebrow">( 03 — START A CONVERSATION )</p><span className="contact-index">LET&apos;S MAKE<br /><em>SOMETHING.</em></span></div><a className="email-link" href="mailto:my6017371@gmail.com">my6017371@gmail.com <ArrowUpRight size={28} /></a><div className="contact-bottom"><button className="copy-button" onClick={copyEmail}><Copy size={15} /> {copied ? 'Copied!' : 'Copy email'}</button><div className="socials"><a href="https://github.com/mohamed-youssef74" target="_blank" rel="noreferrer"><GitBranch size={18} /> GitHub</a><a href="/1-Mohamed_Youssef_CV.pdf" download="Mohamed_Youssef_CV.pdf"><Download size={18} /> CV</a><a href="https://wa.me/201004431773" target="_blank" rel="noreferrer"><Mail size={18} /> WhatsApp</a></div></div></section>
 
       <footer><div className="footer-logo">MOHAMED<br /><span>YOUSSEF</span></div><p>Designed by Mohammed Yossef<br /></p><span className="location"><MapPin size={14} /> Mansoura </span></footer>
     {shot && (
