@@ -34,3 +34,7 @@ footer { padding: 30px 5vw; display: flex; align-items: flex-end; justify-conten
 .lightbox-thumbs button.active { border-color: #ff7043; }
 .lightbox-thumbs img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .lightbox-inner p { font-size: 11px; color: #544f47; margin: 0; }
+
+.cv-button { display: inline-flex; align-items: center; gap: 10px; background: var(--foreground); color: var(--background); border-radius: 999px; padding: 14px 22px; font: 600 12px 'DM Mono', monospace; letter-spacing: .04em; transition: background .2s, transform .2s; }.cv-button small { opacity: .6; font-size: 9px; }.cv-button:hover { background: var(--orange); transform: translateY(-2px); }
+@media (max-width: 760px) { .cv-button { margin-top: 28px; } }
+.cv-button { white-space: nowrap; flex-shrink: 0; }.hero-bottom { max-width: 860px; gap: 28px; }.scroll-note { white-space: nowrap; }
