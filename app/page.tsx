@@ -42,7 +42,7 @@ export default function Page() {
       <section className="hero" id="top">
         <div className="hero-kicker"><span>Frontend Developer</span><span>Mansoura, EGYPT</span></div>
         <div className="hero-title"><span className="title-outline">BUILDING</span><span>DIGITAL</span><span className="title-offset">EXPERIENCES<Asterisk className="asterisk" aria-hidden="true" /></span></div>
-        <div className="hero-bottom"><p className="hero-intro">I&apos;m Mohamed — a junior frontend developer balancing <em>visual craft</em> with thoughtful code, so every interface feels clear, useful, and fast.</p><a className="cv-button" href="/1-Mohamed_Youssef_CV.pdf" download="Mohamed Youssef CV.pdf"><Download size={16} aria-hidden="true" /> Download CV <small>PDF</small></a><div className="scroll-note"><span className="arrow-down">↓</span> SCROLL TO EXPLORE</div></div>
+        <div className="hero-bottom"><p className="hero-intro">I&apos;m Mohamed — a frontend developer balancing <em>visual craft</em> with thoughtful code, so every interface feels clear, useful, and fast.</p><a className="cv-button" href="/1-Mohamed_Youssef_CV.pdf" download="Mohamed Youssef CV.pdf"><Download size={16} aria-hidden="true" /> Download CV <small>PDF</small></a><div className="scroll-note"><span className="arrow-down">↓</span> SCROLL TO EXPLORE</div></div>
         <div className="hero-orbit" aria-hidden="true"><span>REACT • NEXT • HTML5 • CSS3 • REACT • NEXT • HTML5 • CSS3 • </span></div>
       </section>
 
